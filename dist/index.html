@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff4df"><link rel="icon" href="data:,"><title>Torre di Gelato · Gelateria Belmonte</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><span class="cone-icon" aria-hidden="true"><i></i></span><span><small>GELATERIA</small><b>Belmonte</b></span></div><div class="tools"><button id="sound" title="Toggle sound"><span class="sound-icon"></span><span id="sound-label">Sound off</span></button><button id="pause" title="Pause (P)" aria-label="Pause"><i class="pause-icon"></i></button></div></header>
+<main id="stage" aria-label="Gelato stacking game"><canvas id="scene" aria-label="Tap to drop a scoop on the cone"></canvas>
+<div id="awning"><div class="fabric"></div><div class="valance"><h1>Torre di Gelato</h1></div></div>
+<aside class="board"><div class="board-border"><div class="board-title">La lavagna</div><div class="score"><b id="score">03</b><span>SCOOPS<br>STACKED</span></div><div class="board-stats"><span>Best today</span><b id="best">0</b><span>Metri di gelato</span><b id="height">0.0</b></div><div id="spoons" aria-label="3 spoons remaining"><i></i><i></i><i></i></div></div></aside>
+<aside class="ticket"><div class="ticket-stub">G. BELMONTE</div><div class="ticket-main"><small>ON THE SPADE</small><div><i id="flavor-dot"></i><b id="flavor">Pistacchio</b></div></div></aside>
+<div id="action"><button id="drop"><span class="button-cone" aria-hidden="true">▼</span><span id="drop-label">Start stacking</span></button><span id="hint">tap to drop · don't let it lean</span></div>
+<section id="receipt" hidden><small>GELATERIA BELMONTE</small><h2>Lo scontrino</h2><div id="order"></div><div class="total"><span>Total scoops</span><b id="total"></b></div><p id="verdict"></p><i>— Signora Belmonte</i><button id="again">Ancora!</button></section></main>
+<footer><div class="legend"><kbd>Space</kbd> drop a scoop <span>·</span> <kbd>P</kbd> pause</div><div class="wind"><span id="flag">⚑</span><span id="breeze">Sea breeze</span></div></footer>
+<script src="scene.js"></script><script src="gelato.js"></script><script src="ui.js"></script><script src="game.js"></script>
+</body></html>
